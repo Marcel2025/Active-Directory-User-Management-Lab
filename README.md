@@ -86,7 +86,40 @@ Project Summary
 <br>
 <img width="514" height="424" alt="11  Sales_UserPrompt" src="https://github.com/user-attachments/assets/47077c02-8dbf-4e1d-aff4-69bba89e0754" />
 <img width="514" height="424" alt="12  Screenshot 2026-12-22 163823" src="https://github.com/user-attachments/assets/5ad850ca-4d0c-4c97-a9d3-d2b850b93400" />
-<br>(6)	Account Disabling	Account Security: </br>
+<br>
+<br>(6) Resetting User Password:</br>
+<br>
+<br>Open Active Directory Users and Computers from Server Manager.</br>
+<br>
+<img width="514" height="424" alt="PR1" src="https://github.com/user-attachments/assets/db3893cf-80d1-4207-9ec5-55d293aa0acb" />
+<img width="514" height="424" alt="PR2" src="https://github.com/user-attachments/assets/748f88c3-a361-4dde-9737-5bbf9bbc69e1" />
+<br>
+<br>Find the employee account in the appropriate Organizational Unit (OU).</br>
+<br>
+<img width="514" height="424" alt="PR3" src="https://github.com/user-attachments/assets/7933143b-c97a-48ee-8fce-c31381fcfaf7" />
+<br>
+<br>Right-click the account and select Reset Password.</br>
+<br>
+<img width="514" height="424" alt="PR4" src="https://github.com/user-attachments/assets/586bc459-b2d1-440c-88d2-b77cf8cba41b" />
+<br>
+<br>Enter a temporary password and select "User must change password at next logon.</br>
+<br>
+<img width="514" height="424" alt="PR5" src="https://github.com/user-attachments/assets/a899a6f0-a68e-478f-8ffc-0aac89d4048e" />
+<br>
+<br>Confirm the password reset by clicking OK.</br>
+<br>
+<img width="514" height="424" alt="PR6" src="https://github.com/user-attachments/assets/65acb325-40d7-48e0-8315-705cd3395d04" />
+<br>
+<br>Verify the settings and notify the user through an approved secure method.</br>
+<br>
+<img width="514" height="424" alt="PR7" src="https://github.com/user-attachments/assets/37fdb47a-ad03-42b5-9ae0-2833947cc0eb" />
+<img width="514" height="424" alt="PR8" src="https://github.com/user-attachments/assets/a1ac0dbf-3363-4bf7-8f8b-7f3d4ab4bba4" />
+
+
+
+
+
+<br>(7)	Account Disabling	Account Security: </br>
 <br>
 <br>Selecting a fictional employee account.</br>
 <img width="514" height="424" alt="13  disable dwilson" src="https://github.com/user-attachments/assets/42592c52-e622-48a8-a36a-4a8442873f61" />
